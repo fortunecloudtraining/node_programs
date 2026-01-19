@@ -1,0 +1,3 @@
+PS C:\github_projects\node_programs> node example2-copy-file.js  
+File Copied Successfully..
+PS C:\github_projects\node_programs> 
